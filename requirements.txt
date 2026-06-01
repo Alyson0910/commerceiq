@@ -1,0 +1,13 @@
+﻿pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+jupyter
+notebook
+ipykernel
+xgboost
+pytest
+joblib
+kagglehub==0.3.13
