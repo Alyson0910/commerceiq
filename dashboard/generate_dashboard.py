@@ -12,7 +12,7 @@ from plotly.io import to_html
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
 DASHBOARD_DIR = PROJECT_ROOT / "dashboard"
-OUTPUT_FILE = PROJECT_ROOT / "commerceiq_dashboard.html"
+OUTPUT_FILE = PROJECT_ROOT / "index.html"
 
 
 def _read_csv(name: str, **kwargs) -> pd.DataFrame:

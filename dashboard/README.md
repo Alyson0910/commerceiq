@@ -13,7 +13,7 @@ python dashboard/generate_dashboard.py
 輸出檔案：
 
 ```text
-commerceiq_dashboard.html
+index.html
 ```
 
 這是一個 standalone HTML，可以直接用瀏覽器開啟，不需要啟動後端服務。
